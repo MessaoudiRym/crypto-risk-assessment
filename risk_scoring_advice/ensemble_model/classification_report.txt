@@ -1,0 +1,13 @@
+                 precision    recall  f1-score   support
+
+    Market Risk       1.00      0.71      0.83         7
+Technology Risk       1.00      0.86      0.92         7
+Regulatory Risk       0.75      0.50      0.60         6
+  Security Risk       1.00      1.00      1.00         3
+   Project Risk       1.00      0.60      0.75         5
+
+      micro avg       0.95      0.71      0.82        28
+      macro avg       0.95      0.73      0.82        28
+   weighted avg       0.95      0.71      0.81        28
+    samples avg       0.81      0.75      0.76        28
+

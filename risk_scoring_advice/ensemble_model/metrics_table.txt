@@ -1,0 +1,7 @@
+| Classe          |   Support |   Précision |   Rappel |   F1-score |
+|:----------------|----------:|------------:|---------:|-----------:|
+| Market Risk     |         7 |        1.00 |     0.71 |       0.83 |
+| Technology Risk |         7 |        1.00 |     0.86 |       0.92 |
+| Regulatory Risk |         6 |        0.75 |     0.50 |       0.60 |
+| Security Risk   |         3 |        1.00 |     1.00 |       1.00 |
+| Project Risk    |         5 |        1.00 |     0.60 |       0.75 |

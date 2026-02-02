@@ -1,0 +1,53 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# caches / deps
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# build outputs
+dist/
+build/
+out/
+.target/
+.cache/
+.next/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+env/
+.venv/
+venv/
+
+# Build / cache
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Editor
+.vscode/
+
+# secrets
+api_keys.py
